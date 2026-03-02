@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Lucca Antônio | Editor de Vídeo Autônomo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Cabeçário -->
+    <header class="hero">
+        <div class="hero-content">
+            <h1>Transforme suas ideias em vídeos incríveis</h1>
+            <p>Sou Lucca Antônio, editor de vídeo autônomo. Crio vídeos profissionais para empresas, criadores de conteúdo e projetos pessoais.</p>
+            <a href="#contato" class="cta-btn">Solicite um orçamento</a>
+        </div>
+    </header>
+
+    <!-- Navegação da página -->
+    <nav>
+        <ul>
+            <li><a href="#sobre">Sobre</a></li>
+            <li><a href="#servicos">Serviços</a></li>
+            <li><a href="#portfolio">Portfólio</a></li>
+            <li><a href="#depoimentos">Depoimentos</a></li>
+            <li><a href="#contato">Contato</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <!-- Sobre a empresa -->
+        <section id="sobre" class="sobre">
+            <h2>Sobre a Empresa</h2>
+            <p>
+                Fundada por Lucca Antônio, nossa empresa é especializada em edição de vídeo, motion graphics, identidade visual e consultoria criativa. 
+                Atendemos clientes de todos os portes, desde criadores de conteúdo até empresas que buscam se destacar no universo digital.
+            </p>
+            <p>
+                Nosso compromisso é transformar ideias em vídeos impactantes, com criatividade, agilidade e atenção aos detalhes. 
+                Valorizamos a parceria com nossos clientes, oferecendo soluções personalizadas para cada projeto.
+            </p>
+            <ul>
+                <li>+5 anos de experiência no mercado audiovisual</li>
+                <li>Atendimento personalizado e consultoria criativa</li>
+                <li>Entrega ágil e suporte dedicado</li>
+            </ul>
+        </section>
+        <!-- Serviços que a empresa oferece-->
+        <section id="servicos">
+            <h2>O que eu faço</h2>
+            <div class="servicos-container">
+                <div class="servico-card">
+                    <h3>Identidade Visual</h3>
+                    <p>Ajudo a criar uma identidade visual para a sua empresa, contendo elementos que condizem com o que você quer passar.</p>
+                </div>
+                <div class="servico-card">
+                    <h3>Motion Graphics</h3>
+                    <p>Animações, legendas animadas e gráficos para dar vida ao seu conteúdo.</p>
+                </div>
+                <div class="servico-card">
+                    <h3>Consultoria Criativa</h3>
+                    <p>Ajudo a planejar roteiros, storytelling e estratégias para prender e engajar seu público.</p>
+                </div>
+                <div class="servico-card">
+                    <h3>Edição de Fotos</h3>
+                    <p>Edito fotos transformando fotos perdidas em fotos incríveis, podendo recuperar fotos antigas.</p>
+                </div>
+                <div class="servico-card">
+                    <h3>Edição de Vídeos</h3>
+                    <p>Faço edição de vídeo profissional, podendo editar trabalhos que necessite seriedade e contenha conteúdos importantes,
+                         mas também faço edição de vídeos descontraidos, como Youtube, Tiktok, Instagram e mais. 
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portfólio contendo apenas thumbnails, para não utilizar de vídeos reais -->
+        <section id="portfolio">
+            <h2>Portfólio</h2>
+            <div class="portfolio-grid">
+                <div class="portfolio-item">
+                    <video src="video1.mp4" controls poster="imagens/apple-aapl34-iphone.jpg"></video>
+                    <p>Vídeo Institucional - Empresa X</p>
+                </div>
+                <div class="portfolio-item">
+                    <video src="video2.mp4" controls poster="imagens/creative-youtube-thumbnail-design-template_505751-6051.avif"></video>
+                    <p>Reel para Instagram - Influencer Y</p>
+                </div>
+                <div class="portfolio-item">
+                    <video src="video3.mp4" controls poster="imagens/erganic-flat-motiongraphics-landing-page_52683-60293.avif"></video>
+                    <p>Motion Graphics - Startup Z</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Feedbacks dos clientes -->
+        <section id="feedbacks">
+            <h2>Feedback dos clientes</h2>
+            <blockquote>"O Lucca transformou nosso vídeo institucional! Profissionalismo e criatividade do início ao fim." – Beltrano</blockquote>
+            <blockquote>"Entrega rápida e resultado acima do esperado. Recomendo!" – Cliclano</blockquote>
+            <blockquote>"O Lucca restaurou edita vídeos para mim à 3 anos e sempre com a melhor qualidade!" – Fulano</blockquote>
+        </section>
+
+        <!-- Contato -->
+        <section id="contato">
+            <h2>Fale comigo</h2>
+            <form id="form" onsubmit="enviarFormulario(event);">
+                <label for="nome">Nome:</label>
+                <input type="text" name="nome" id="nome" required>
+
+                <label for="email">E-mail:</label>
+                <input type="email" name="email" id="email" required>
+
+                <label for="mensagem">Mensagem:</label>
+                <textarea name="mensagem" id="mensagem" rows="4" required></textarea>
+
+                <button type="submit">Enviar mensagem</button>
+                <p id="resposta"></p>
+            </form>
+        </section>
+
+        <!--Coloquei redes sociais aleatórias*** -->
+        <section id="redes">
+            <h2>Redes Sociais</h2>
+            <ul class="social-links">
+                <li><a href="https://www.instagram.com/lucca" target="_blank">Instagram</a></li>
+                <li><a href="https://Facebook.com/lucca" target="_blank">Facebook</a></li>
+                <li><a href="https://www.linkedin.com/in/lucca" target="_blank">LinkedIn</a></li>
+            </ul>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Lucca Antônio | Editor de Vídeo Autônomo. Todos os direitos reservados.</p>
+    </footer>
+
+    
+</body>
+</html>
